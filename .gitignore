@@ -1,0 +1,8 @@
+/config_private.h
+.DS_Store
+docs/.DS_Store
+docs/superpowers/.DS_Store
+~$*
+report_assets/
+Project_2_Final_Report_*
+*.xlsx
